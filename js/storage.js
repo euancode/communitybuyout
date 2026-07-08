@@ -204,12 +204,21 @@ const CB = (() => {
 
   // ---------- Demo seed data ----------
   function seedIfEmpty() {
-    if (getUsers().length === 0) {
+    if (!findUserByEmail('admin@communitybuyout.local')) {
       registerUser({
         name: 'Site Admin',
         email: 'admin@communitybuyout.local',
         password: 'admin123',
         isAdmin: true,
+      });
+    }
+
+    if (!findUserByEmail('demo@communitybuyout.local')) {
+      registerUser({
+        name: 'Demo User',
+        email: 'demo@communitybuyout.local',
+        password: 'demo1234',
+        isAdmin: false,
       });
     }
 

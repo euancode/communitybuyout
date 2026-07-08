@@ -30,11 +30,11 @@ Then visit `http://localhost:8000/index.html`.
   write the constitution, manage the project team (minimum 3 people
   enforced), and mark a project active / funded / closed.
 
-## Demo admin login
+## Demo logins
 
 ```
-email: admin@communitybuyout.local
-password: admin123
+admin: admin@communitybuyout.local / admin123
+user:  demo@communitybuyout.local / demo1234
 ```
 
 A demo project ("The Old Reading Rooms") is seeded automatically the first
